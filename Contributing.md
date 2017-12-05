@@ -4,7 +4,7 @@ Create a new branch with a informative name following the convention `{type}/{wr
 ```
 $ git checkout -b visualization/boxplot
 ```
-Create your wrapper under the inside `steps/{type}/{wrappername}` directory
+Create your wrapper inside the `steps/{type}/{wrappername}` directory
 ```
 $ mkdir -p steps/visualization/boxplot
 ```
